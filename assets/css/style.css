@@ -29,7 +29,7 @@
     padding: 0 15px;
     border: 1px solid #ccc;
     border-radius: 8px;
-    background-color: #f4f1f1;
+    background-color: #f2f0f3;
 }
 
 .search-box input {
@@ -37,7 +37,7 @@
     border: 0;
     outline: 0;
     font-size: 16px;
-    background-color: #f4f1f1;
+    background-color: #f2f0f3;
 }
 
 .search-button {
@@ -65,6 +65,7 @@
     justify-content: space-evenly;
     background: #ff7a00;
     font-size: 14px;
+    color: #f0f0f0;
 }
 
 .sort-form {
@@ -129,8 +130,7 @@
 
 .product-price {
     margin-bottom: 6px !important;
-    font-weight: bold;
-}
+    text-align: right;
 
 @media (max-width: 1024px) {
     .product-grid {
