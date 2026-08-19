@@ -145,6 +145,7 @@ body {
 .load-more {
     display: flex;
     justify-content: center;
+    padding-top: 30px;
 }
 
 .load-more button{
